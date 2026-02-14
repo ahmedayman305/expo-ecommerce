@@ -9,7 +9,7 @@ const syncUser = inngest.createFunction(
   { event: "clerk/user.created" },
   async ({ event }) => {
     await connectDB();
-    const { id, email_adresses, first_name, last_name, image_url } = event;
+    const { id, email_adresses, first_name, last_name, image_url } = event.data;
 
     const newUser = {
       clerkId: id,

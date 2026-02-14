@@ -13,5 +13,8 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js"
+  },
+  "devDependencies": {
+    "inngest-cli": "^1.17.0"
   }
 }
