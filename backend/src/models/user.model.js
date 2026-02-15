@@ -42,20 +42,25 @@ const userSchema = new mongoose.Schema(
       required: true,
       unique: true,
     },
+
     name: {
       type: String,
       required: true,
     },
+
     imageUrl: {
       type: String,
       default: "",
     },
+
     clerkId: {
       type: String,
       unique: true,
       required: true,
     },
+
     addresses: [addressSchema],
+
     wishlist: [
       {
         type: mongoose.Schema.Types.ObjectId,
@@ -63,9 +68,7 @@ const userSchema = new mongoose.Schema(
       },
     ],
   },
-  {
-    timestamps: true,
-  },
+  { timestamps: true },
 );
 
 export const User = mongoose.model("User", userSchema);
