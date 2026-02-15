@@ -3,7 +3,9 @@ import { ENV } from "./env.js";
 
 export const connectDB = async () => {
   try {
-    const conn = await mongoose.connect(ENV.DB_URL);
+    const conn = await mongoose.connect(ENV.DB_URL, {
+      dbName: "ecommerce_db",
+    });
     console.log(`✅ Connected to monogoDB : ${conn.connection.host}`);
   } catch (error) {
     console.error("💥 monogoDB connection error");
